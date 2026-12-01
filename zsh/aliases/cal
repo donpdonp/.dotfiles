@@ -5,7 +5,8 @@ cal() {
     cal=$ncalpath
   else
     cal=$calpath
+    calopt=-3
   fi
 
-  $cal $@
+  $cal $calopt $@
 }
